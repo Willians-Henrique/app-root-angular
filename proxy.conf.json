@@ -1,0 +1,14 @@
+{
+  "/mfe-auth": {
+    "target": "http://127.0.0.1:9001",
+    "pathRewrite": {
+      "^/mfe-auth": ""
+    }
+  },
+  "/mfe-person": {
+    "target": "http://127.0.0.1:9002",
+    "pathRewrite": {
+      "^/mfe-person": ""
+    }
+  }
+}

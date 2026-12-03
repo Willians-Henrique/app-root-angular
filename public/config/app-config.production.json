@@ -1,0 +1,4 @@
+{
+  "environment": "production",
+  "importMap": "config/mfe-importmaps.production.json"
+}

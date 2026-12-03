@@ -1,0 +1,10 @@
+{
+  "imports": {
+    "@imobiliaria/auth": "/mfe-auth/main.js",
+    "@imobiliaria/person": "/mfe-person/main.js"
+  },
+  "manifest": [
+    { "entrypoint": "/auth", "module": "@imobiliaria/auth" },
+    { "entrypoint": "/pessoas", "module": "@imobiliaria/person" }
+  ]
+}

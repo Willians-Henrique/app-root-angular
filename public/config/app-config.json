@@ -1,0 +1,4 @@
+{
+  "environment": "local",
+  "importMap": "config/mfe-importmaps.local.json"
+}
